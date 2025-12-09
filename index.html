@@ -2696,13 +2696,40 @@ ${selectedTechnique}
                                                 marginTop: '30px',
                                                 marginBottom: '20px'
                                             }}>
+                                                {/* Выбранный вариант ответа */}
+                                                <div style={{
+                                                    marginBottom: '20px',
+                                                    paddingBottom: '20px',
+                                                    borderBottom: '1px solid rgba(0,0,0,0.1)'
+                                                }}>
+                                                    <div style={{
+                                                        fontSize: '0.9em',
+                                                        color: '#718096',
+                                                        marginBottom: '8px',
+                                                        fontWeight: '600'
+                                                    }}>
+                                                        Ваш выбор:
+                                                    </div>
+                                                    <div style={{
+                                                        fontSize: '1.05em',
+                                                        color: '#2d3748',
+                                                        lineHeight: '1.6',
+                                                        whiteSpace: 'pre-line',
+                                                        fontStyle: 'italic'
+                                                    }}>
+                                                        {currentScenario?.choices?.[selectedChoice]?.text}
+                                                    </div>
+                                                </div>
+                                                
+                                                {/* Пояснение */}
                                                 <h3 style={{
                                                     color: currentScenario?.choices?.[selectedChoice]?.isBest ? '#00C853' : '#dc2626',
                                                     marginTop: 0,
-                                                    marginBottom: '20px'
+                                                    marginBottom: '15px',
+                                                    fontSize: '1.1em'
                                                 }}>
                                                     {currentScenario?.choices?.[selectedChoice]?.isBest ? '🔥 ' : '💬 '}
-                                                    Комментарий к вашему выбору
+                                                    Пояснение
                                                 </h3>
                                                 <div style={{
                                                     lineHeight: '1.8',
